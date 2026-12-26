@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#1f5a49">
+<title>Leitura do dia</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<nav><button id="ant" aria-label="Dia anterior">‹</button><button id="hoje">Ir para hoje</button><button id="prox" aria-label="Próximo dia">›</button></nav>
+<h1 id="data"></h1><p class="sub" id="titulo"></p>
+<button id="play"></button><p id="aviso" role="status"></p>
+<div id="caixa" hidden><div id="player"></div></div>
+<div class="ctl" id="ctl" hidden><button id="pula">Pular capítulo</button><button id="vel"></button></div>
+<p class="nota" id="nota"></p>
+<ol id="lista"></ol><button id="marca"></button>
+<section class="sem"><div class="mes"><button id="mant" aria-label="Mês anterior">‹</button><h2 id="mes"></h2><button id="mprox" aria-label="Próximo mês">›</button></div>
+<div class="wk" aria-hidden="true"><span>dom</span><span>seg</span><span>ter</span><span>qua</span><span>qui</span><span>sex</span><span>sáb</span></div><div id="dias"></div><p id="conta"></p></section>
+</main>
+<script src="leituras.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

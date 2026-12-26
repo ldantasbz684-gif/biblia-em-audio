@@ -1,0 +1,16 @@
+{
+ "name": "Leitura do dia",
+ "short_name": "Leitura",
+ "lang": "pt-BR",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#f3f5f2",
+ "theme_color": "#1f5a49",
+ "icons": [
+  {
+   "src": "icone.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
